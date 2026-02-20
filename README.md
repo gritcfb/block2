@@ -15,6 +15,8 @@ How to Run
 Requires:
 * Node.js
 
+Install dependencies with "npm install"
+
 Run the scanner like:
 "node scanner.js https://www.example.com/"
 
@@ -23,6 +25,8 @@ Replace "https://www.example.com/" with the URL you want to scan!
 Dependencies
 -
 This project uses axios for making HTTP requests
+
+Install with "npm install axios"
 
 Limitations
 -
